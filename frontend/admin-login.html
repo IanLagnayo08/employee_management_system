@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login · EMS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-header">
+                <h1>Admin Login</h1>
+                <p>Access the administrator dashboard</p>
+            </div>
+            
+            <div id="error-message" class="error-message"></div>
+            <div id="success-message" class="success-message"></div>
+            
+            <form id="adminLoginForm" class="auth-form">
+                <div class="form-group">
+                    <label for="employeeNumber">Employee Number</label>
+                    <input 
+                        type="text" 
+                        id="employeeNumber" 
+                        name="employeeNumber" 
+                        class="modern-input"
+                        required 
+                        placeholder="Enter your admin employee number"
+                    >
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input 
+                        type="password" 
+                        id="password" 
+                        name="password" 
+                        class="modern-input"
+                        required 
+                        placeholder="Enter your password"
+                    >
+                </div>
+                
+                <button type="submit" class="auth-button" id="loginBtn">Login as Admin</button>
+            </form>
+            
+            <div class="auth-footer">
+                <p>Switch to employee access?</p>
+                <div class="auth-links" style="gap: 2rem;">
+                    <a href="login.html">Employee Login</a>
+                    <span class="link-separator" style="font-size: 1.2rem;">•</span>
+                    <a href="home.html">Back to Home</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="js/app.js"></script>
+</body>
+</html>

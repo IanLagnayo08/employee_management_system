@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Documents · EMS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="upload-container">
+            <div class="dashboard-header">
+                <h1>Document Upload</h1>
+                <button id="logoutBtn" class="btn btn-logout">Logout</button>
+            </div>
+            
+            <div id="error-message" class="error-message"></div>
+            <div id="success-message" class="success-message"></div>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-value" id="uploadedCount">0/5</div>
+                    <div class="stat-label">DOCUMENTS UPLOADED</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="completionCount">0/5</div>
+                    <div class="stat-label">COMPLETION</div>
+                </div>
+            </div>
+            
+            <div class="progress-section">
+                <div class="progress-header">
+                    <h3>Upload Progress</h3>
+                    <span class="progress-count" id="progressCount">0/5</span>
+                </div>
+                <div class="progress-bar-large">
+                    <div id="uploadProgress" class="progress-fill-large" style="width: 0%;"></div>
+                </div>
+            </div>
+            
+            <div class="documents-status">
+                <h3>Current Documents</h3>
+                <div class="status-list" id="documentStatusList"></div>
+            </div>
+            
+            <div class="upload-section">
+                <h3>Upload New Documents</h3>
+                <p class="upload-info">Accepted formats: PDF, JPG, PNG (Max 5MB each)</p>
+                
+                <form id="uploadForm" enctype="multipart/form-data">
+                    <div class="upload-grid" id="uploadGrid"></div>
+                    
+                    <div class="upload-actions">
+                        <button type="submit" class="btn btn-primary" id="uploadBtn">Upload Selected Files</button>
+                        <a href="dashboard.html" class="btn btn-secondary">Back to Dashboard</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    
+    <div id="documentViewerModal" class="document-viewer-modal">
+        <div class="document-viewer-content">
+            <div class="document-viewer-header">
+                <div>
+                    <h3 id="viewerDocumentTitle">Document Viewer</h3>
+                    <div class="document-subtitle" id="viewerDocumentSubtitle"></div>
+                </div>
+                <button class="document-viewer-close" id="closeViewerModal">&times;</button>
+            </div>
+            <div class="document-viewer-body" id="viewerDocumentBody">
+                <div class="document-loading">
+                    <div class="spinner"></div>
+                    <p>Loading document...</p>
+                </div>
+            </div>
+            <div class="document-viewer-footer">
+                <button class="btn btn-close" id="closeViewerBtn">Close</button>
+                <a href="#" id="downloadDocumentBtn" class="btn btn-download" download>Download Document</a>
+            </div>
+        </div>
+    </div>
+    
+    <script src="js/app.js"></script>
+</body>
+</html>

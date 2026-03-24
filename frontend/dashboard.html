@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Dashboard · EMS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="dashboard-container">
+            <div class="dashboard-header">
+                <h1>Employee Dashboard</h1>
+                <div class="header-actions">
+                    <button id="uploadBtn" class="btn btn-primary">Upload Documents</button>
+                    <button id="logoutBtn" class="btn btn-logout">Logout</button>
+                </div>
+            </div>
+            
+            <div class="profile-section">
+                <div class="profile-header">
+                    <h2>Profile Information</h2>
+                    <button id="editBtn" class="btn btn-edit">Edit Profile</button>
+                </div>
+                
+                <div class="profile-stats">
+                    <div class="stat-pill">
+                        <span class="stat-label">Status</span>
+                        <span class="stat-label-separator">:</span>
+                        <span id="status" class="stat-value status-badge pending">-</span>
+                    </div>
+                    <div class="stat-pill">
+                        <span class="stat-label">Documents</span>
+                        <span class="stat-label-separator">:</span>
+                        <span id="uploadedCount" class="stat-value">0/5</span>
+                    </div>
+                </div>
+                
+                <div class="profile-grid">
+                    <div class="info-card">
+                        <div class="info-label">Employee Number</div>
+                        <div class="info-value" id="empNumber">-</div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-label">Full Name</div>
+                        <div class="info-value" id="fullName">-</div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-label">Position</div>
+                        <div class="info-value" id="position">-</div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-label">Date Hired</div>
+                        <div class="info-value" id="dateHired">-</div>
+                    </div>
+                </div>
+                
+                <div id="editForm" class="edit-form hidden">
+                    <h3>Edit Profile</h3>
+                    
+                    <div class="form-group">
+                        <label for="editFullName">Full Name</label>
+                        <input type="text" id="editFullName" class="modern-input" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="editPosition">Position</label>
+                        <input type="text" id="editPosition" class="modern-input" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="editDateHired">Date Hired</label>
+                        <input type="date" id="editDateHired" class="modern-input" required>
+                    </div>
+                    
+                    <div class="edit-actions">
+                        <button id="saveBtn" class="btn btn-save">Save Changes</button>
+                        <button id="cancelBtn" class="btn btn-cancel">Cancel</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="documents-section">
+                <div class="section-header">
+                    <h2>Document Upload Progress</h2>
+                </div>
+                
+                <div class="progress-container">
+                    <div class="progress-info">
+                        <span class="progress-label">Overall Completion</span>
+                        <span class="progress-percentage" id="progressPercentage">0%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div id="progressFill" class="progress-fill" style="width: 0%;"></div>
+                    </div>
+                </div>
+                
+                <div class="documents-grid">
+                    <div class="document-card" data-type="sss">
+                        <div class="document-details">
+                            <div class="document-title">SSS</div>
+                            <div class="document-subtitle">Social Security System</div>
+                        </div>
+                        <span id="sssBadge" class="document-badge pending">Not Uploaded</span>
+                    </div>
+                    
+                    <div class="document-card" data-type="pagibig">
+                        <div class="document-details">
+                            <div class="document-title">PAGIBIG</div>
+                            <div class="document-subtitle">Home Development Mutual Fund</div>
+                        </div>
+                        <span id="pagibigBadge" class="document-badge pending">Not Uploaded</span>
+                    </div>
+                    
+                    <div class="document-card" data-type="philhealth">
+                        <div class="document-details">
+                            <div class="document-title">PHILHEALTH</div>
+                            <div class="document-subtitle">Philippine Health Insurance</div>
+                        </div>
+                        <span id="philhealthBadge" class="document-badge pending">Not Uploaded</span>
+                    </div>
+                    
+                    <div class="document-card" data-type="tin">
+                        <div class="document-details">
+                            <div class="document-title">TIN</div>
+                            <div class="document-subtitle">Tax Identification Number</div>
+                        </div>
+                        <span id="tinBadge" class="document-badge pending">Not Uploaded</span>
+                    </div>
+                    
+                    <div class="document-card" data-type="medical">
+                        <div class="document-details">
+                            <div class="document-title">Medical</div>
+                            <div class="document-subtitle">Medical Certificate</div>
+                        </div>
+                        <span id="medicalBadge" class="document-badge pending">Not Uploaded</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="js/app.js"></script>
+</body>
+</html>
